@@ -15,21 +15,27 @@ const Header: React.FC = () => {
 
   // Close mobile menu when clicking outside
   useEffect(() => {
+    // Close mobile menu when clicking outside.
+    // Allow clicks on the mobile menu button itself (prevents immediate close when opening).
     const handleClickOutside = (event: MouseEvent) => {
-      if (isMenuOpen && !(event.target as Element).closest('.mobile-menu-container')) {
+      const target = event.target as Element;
+      const clickedMenu = target.closest('.mobile-menu-container');
+      const clickedButton = target.closest('.mobile-menu-button');
+      if (isMenuOpen && !clickedMenu && !clickedButton) {
         setIsMenuOpen(false);
       }
     };
-    
+
     if (isMenuOpen) {
-      document.addEventListener('click', handleClickOutside);
+      // Use capture phase to catch clicks reliably and avoid timing issues
+      document.addEventListener('click', handleClickOutside, true);
       document.body.style.overflow = 'hidden'; // Prevent background scroll
     } else {
       document.body.style.overflow = 'unset';
     }
-    
+
     return () => {
-      document.removeEventListener('click', handleClickOutside);
+      document.removeEventListener('click', handleClickOutside, true);
       document.body.style.overflow = 'unset';
     };
   }, [isMenuOpen]);
@@ -98,7 +104,7 @@ const Header: React.FC = () => {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="lg:hidden p-2 text-gray-700 touch-target focus-visible tap-highlight-none"
+              className="mobile-menu-button lg:hidden p-2 text-gray-700 touch-target focus-visible tap-highlight-none relative z-50"
               aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMenuOpen}
             >

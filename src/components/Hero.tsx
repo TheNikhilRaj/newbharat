@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-orange-50 via-white to-green-50 pt-20 md:pt-0">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-orange-50 via-white to-green-50 pt-6 md:pt-0">
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-4 md:left-10 w-48 h-48 md:w-72 md:h-72 bg-orange-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-pulse will-change-transform"></div>
@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
         }}></div>
       </div>
 
-<div className="mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pt-28 pb-12 relative z-10">
+<div className="mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pt-12 pb-12 relative z-10">
   <div className="text-center max-w-4xl mx-auto">
     {/* Main Headline */}
     <div className="mb-6">
