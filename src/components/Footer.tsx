@@ -28,9 +28,9 @@ const Footer: React.FC = () => {
                 <p className="text-gray-400">2025</p>
               </div>
             </div>
-            <p className="text-gray-300 leading-relaxed mb-6 max-w-lg">
+            <p className="text-gray-300 leading-relaxed mb-6 max-w-xl">
               India's premier startup pitching platform where innovation meets opportunity. 
-              Join thousands of entrepreneurs competing for ₹50+ Lakh and connect with 
+              Join thousands of entrepreneurs competing for ₹3 Lakh and connect with 
               20+ active investors across the nation.
             </p>
             <div className="space-y-3">

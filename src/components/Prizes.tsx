@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Trophy, Medal, Award, Crown } from 'lucide-react';
 
 const Prizes: React.FC = () => {
-  const [isVisible, setIsVisible] = useState(false);
+  const [, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -21,32 +21,6 @@ const Prizes: React.FC = () => {
 
     return () => observer.disconnect();
   }, []);
-
-  const AnimatedNumber: React.FC<{ value: number; suffix?: string }> = ({ value, suffix = '' }) => {
-    const [count, setCount] = useState(0);
-
-    useEffect(() => {
-      if (!isVisible) return;
-
-      const duration = 2000;
-      const increment = value / (duration / 50);
-      let current = 0;
-
-      const timer = setInterval(() => {
-        current += increment;
-        if (current >= value) {
-          setCount(value);
-          clearInterval(timer);
-        } else {
-          setCount(Math.floor(current));
-        }
-      }, 50);
-
-      return () => clearInterval(timer);
-    }, [isVisible, value]);
-
-    return <span>{count.toLocaleString('en-IN')}{suffix}</span>;
-  };
 
   return (
     <section id="prizes" ref={sectionRef} className="scroll-mt-16 py-16 bg-gradient-to-br from-yellow-50 via-orange-50 to-red-50">

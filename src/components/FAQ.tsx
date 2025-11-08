@@ -23,7 +23,7 @@ const FAQ: React.FC = () => {
     },
     {
       question: "When will the prize money be distributed?",
-      answer: "Prize money will be distributed immediately after the winners' announcement ceremony on December 1, 2025. Winners will receive their cash prizes through secure bank transfers within 7 working days. All prizes are in Indian Rupees and will be transferred to Indian bank accounts."
+      answer: "Prize money will be distributed immediately after the winners' announcement ceremony on February 28, 2025. Winners will receive their cash prizes through secure bank transfers within 7 working days. All prizes are in Indian Rupees and will be transferred to Indian bank accounts."
     },
     {
       question: "Do I need a fully developed product to participate?",
@@ -47,7 +47,7 @@ const FAQ: React.FC = () => {
     },
     {
       question: "What if I miss the registration deadline?",
-      answer: "Unfortunately, the registration deadline of October 15, 2025, is firm with no extensions possible. We encourage early registration to avoid last-minute technical issues. Registration closes at 11:59 PM IST on October 15, 2025."
+      answer: "Unfortunately, the registration deadline of December 25, 2025, is firm with no extensions possible. We encourage early registration to avoid last-minute technical issues. Registration closes at 11:59 PM IST on December 25, 2025."
     },
     {
       question: "Are there any hidden costs or additional fees?",
@@ -63,7 +63,7 @@ const FAQ: React.FC = () => {
     },
     {
       question: "What makes PitchKaroIndia different from other competitions?",
-      answer: "PitchKaroIndia offers India's largest startup prize pool (₹50+ Lakh), evaluation by 50+ expert judges including IIT professors, guaranteed investor access for winners, transparent merit-based selection, ongoing mentorship support, and a truly national platform. Plus, our ₹249 registration fee is incredibly affordable for the value provided."
+      answer: "PitchKaroIndia offers India's largest startup prize pool (₹3 Lakh), evaluation by 50+ expert judges including IIT professors, guaranteed investor access for winners, transparent merit-based selection, ongoing mentorship support, and a truly national platform. Plus, our ₹249 registration fee is incredibly affordable for the value provided."
     }
   ];
 

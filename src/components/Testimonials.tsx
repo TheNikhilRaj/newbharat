@@ -112,18 +112,18 @@ const Testimonials: React.FC = () => {
         </div>
 
         {/* Success Promise */}
-        <div className="bg-gradient-to-r from-orange-500 to-green-600 text-white p-12 rounded-2xl text-center">
+        <div className="bg-gradient-to-r from-orange-500 to-green-600 text-white p-8 rounded-2xl text-center">
           <h3 className="text-3xl font-bold mb-6">Our Promise to India</h3>
           <p className="text-xl leading-relaxed max-w-4xl mx-auto mb-8">
             "We commit to creating India's most transparent, merit-based, and rewarding startup platform. 
             Every rupee of prize money will reach deserving winners. Every innovative idea will receive fair evaluation. 
             Every participant will gain valuable insights and connections. This is our pledge to India's entrepreneurial future."
           </p>
-          <div className="flex items-center justify-center space-x-8 text-lg font-semibold">
+          {/* <div className="flex items-center justify-center space-x-8 text-lg font-semibold">
             <div>✅ 100% Transparent</div>
             <div>✅ Merit-Based</div>
             <div>✅ Guaranteed Prizes</div>
-          </div>
+          </div> */}
         </div>
 
         {/* Call to Action */}

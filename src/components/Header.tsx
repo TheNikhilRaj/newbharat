@@ -60,10 +60,11 @@ const Header: React.FC = () => {
                 <img src="/pitchkaro-icon-1.png" alt="Pasted image 2" className="h-8 w-8 object-contain" />
               </div>
               <div>
-                <h1 className="text-lg sm:text-xl font-bold bg-gradient-to-r from-gray-900 to-gray-900 bg-clip-text text-transparent">
+                <h1 className="text-lg sm:text-xl font-bold bg-gradient-to-r from-gray-900 to-gray-900 bg-clip-text text-transparent leading-tight">
                   PitchKaroIndia
                 </h1>
-                <p className="text-xs text-gray-600 hidden sm:block">2025</p>
+                {/* Show year on all screen sizes (was hidden on small screens) */}
+                <p className="text-xs text-gray-600 block">2025</p>
               </div>
             </div>
 
