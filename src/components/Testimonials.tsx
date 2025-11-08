@@ -23,7 +23,14 @@ const Testimonials: React.FC = () => {
       title: "Former Startup Founder, Now Angel Investor",
       type: "entrepreneur",
       avatar: "👩‍💻"
-    }
+    },
+    {
+      quote: "With its merit-based approach and inclusive participation, PitchKaroIndia complements India's startup ecosystem beautifully - turning ideas into action, and dreamers into doers.",
+      author: "Neha Bansal",
+      title: "Startup Ecosystem Advisor",
+      type: "entrepreneur",
+      avatar: "👩‍💻"
+    },
   ];
 
   const visionStatements = [
@@ -106,7 +113,7 @@ const Testimonials: React.FC = () => {
 
         {/* Success Promise */}
         <div className="bg-gradient-to-r from-orange-500 to-green-600 text-white p-12 rounded-2xl text-center">
-          <h3 className="text-3xl font-bold mb-6">🇮🇳 Our Promise to India 🇮🇳</h3>
+          <h3 className="text-3xl font-bold mb-6">Our Promise to India</h3>
           <p className="text-xl leading-relaxed max-w-4xl mx-auto mb-8">
             "We commit to creating India's most transparent, merit-based, and rewarding startup platform. 
             Every rupee of prize money will reach deserving winners. Every innovative idea will receive fair evaluation. 
@@ -135,7 +142,7 @@ const Testimonials: React.FC = () => {
           >
             <span>Join the Revolution - Register Now</span>
           </a>
-          <p className="mt-4 text-gray-600">Only ₹249 | Deadline: October 15, 2025</p>
+          <p className="mt-4 text-gray-600">Only ₹249 | Deadline: December 25, 2025</p>
         </div>
       </div>
     </section>

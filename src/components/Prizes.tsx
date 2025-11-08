@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Trophy, Medal, Award, Star, Crown } from 'lucide-react';
+import { Trophy, Medal, Award, Crown } from 'lucide-react';
 
 const Prizes: React.FC = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -49,11 +49,11 @@ const Prizes: React.FC = () => {
   };
 
   return (
-    <section id="prizes" ref={sectionRef} className="py-20 bg-gradient-to-br from-yellow-50 via-orange-50 to-red-50">
+    <section id="prizes" ref={sectionRef} className="scroll-mt-16 py-16 bg-gradient-to-br from-yellow-50 via-orange-50 to-red-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Prize Pool: <span className="bg-gradient-to-r from-yellow-500 via-orange-500 to-red-500 bg-clip-text text-transparent">₹50+ Lakh</span>
+            Prize Pool: <span className="bg-gradient-to-r from-yellow-500 via-orange-500 to-red-500 bg-clip-text text-transparent">₹<AnimatedNumber value={300000} /></span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             India's most rewarding startup competition with substantial cash prizes and invaluable opportunities for growth.
@@ -66,7 +66,7 @@ const Prizes: React.FC = () => {
             <Trophy className="h-16 w-16 text-yellow-500 mx-auto mb-4" />
             <h3 className="text-2xl font-bold text-gray-800 mb-2">Total Prize Pool</h3>
             <div className="text-5xl font-bold bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent">
-              ₹50+ Lakh
+              ₹<AnimatedNumber value={300000} />
             </div>
             <p className="text-gray-600 mt-2">Cash + Opportunities</p>
           </div>
@@ -80,11 +80,11 @@ const Prizes: React.FC = () => {
               <Crown className="h-12 w-12 text-yellow-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-yellow-800 mb-2">1st Prize</h3>
               <div className="text-4xl font-bold text-yellow-600 mb-2">
-                ₹10 Lakh
+                ₹1.2 Lakh
               </div>
               <p className="text-yellow-700 font-semibold">Winner</p>
               <div className="mt-4 space-y-2 text-sm text-yellow-700">
-                <p>• Cash Prize: ₹10,00,000</p>
+                <p>• Cash Prize: ₹1,20,000</p>
                 <p>• Investor Meetings</p>
                 <p>• Media Coverage</p>
                 <p>• Mentorship Program</p>
@@ -98,11 +98,11 @@ const Prizes: React.FC = () => {
               <Medal className="h-12 w-12 text-gray-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-gray-800 mb-2">2nd Prize</h3>
               <div className="text-4xl font-bold text-gray-600 mb-2">
-                ₹5 Lakh
+                ₹60 Thousand
               </div>
               <p className="text-gray-700 font-semibold">Runner-up</p>
               <div className="mt-4 space-y-2 text-sm text-gray-700">
-                <p>• Cash Prize: ₹5,00,000</p>
+                <p>• Cash Prize: ₹60,000</p>
                 <p>• Investor Connect</p>
                 <p>• Recognition</p>
                 <p>• Networking Access</p>
@@ -116,11 +116,11 @@ const Prizes: React.FC = () => {
               <Award className="h-12 w-12 text-orange-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-orange-800 mb-2">3rd Prize</h3>
               <div className="text-4xl font-bold text-orange-600 mb-2">
-                ₹3 Lakh
+                ₹40 Thousand
               </div>
               <p className="text-orange-700 font-semibold">Second Runner-up</p>
               <div className="mt-4 space-y-2 text-sm text-orange-700">
-                <p>• Cash Prize: ₹3,00,000</p>
+                <p>• Cash Prize: ₹40,000</p>
                 <p>• Mentorship</p>
                 <p>• Certificate</p>
                 <p>• Platform Access</p>
@@ -134,11 +134,11 @@ const Prizes: React.FC = () => {
               <Award className="h-12 w-12 text-blue-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-blue-800 mb-2">4th Prize</h3>
               <div className="text-4xl font-bold text-blue-600 mb-2">
-                ₹2 Lakh
+                ₹20 Thousand
               </div>
               <p className="text-blue-700 font-semibold">Excellence Award</p>
               <div className="mt-4 space-y-2 text-sm text-blue-700">
-                <p>• Cash Prize: ₹2,00,000</p>
+                <p>• Cash Prize: ₹20,000</p>
                 <p>• Recognition</p>
                 <p>• Certificate</p>
                 <p>• Network Access</p>
@@ -154,16 +154,16 @@ const Prizes: React.FC = () => {
             <div className="flex items-center justify-center space-x-4 mb-4">
               <Trophy className="h-10 w-10" />
               <div>
-                <p className="text-2xl font-bold">Top 30 Finalists</p>
-                <p className="text-xl">Each receive ₹1 Lakh</p>
+                <p className="text-2xl font-bold">Top 8 Finalists</p>
+                <p className="text-xl">Each receive ₹7,500 Each</p>
               </div>
               <Trophy className="h-10 w-10" />
             </div>
             <p className="text-lg">
-              Beyond the top 4, we recognize the next 30 most promising startups with ₹1 Lakh each plus mentorship and spotlight opportunities.
+              Beyond the top 4, we recognize the next 8 most promising startups with ₹7,500 each plus mentorship and spotlight opportunities.
             </p>
             <p className="text-sm mt-2 opacity-90">
-              Total for Top 30: ₹30,00,000 (₹1,00,000 × 30)
+              Total for Top 8: ₹60,000 (₹7,500 × 8)
             </p>
             <div className="mt-4 bg-white/20 backdrop-blur-sm p-4 rounded-lg">
               <p className="text-lg font-bold">Apne idea ko startup me badalne ka mauka</p>
@@ -173,7 +173,7 @@ const Prizes: React.FC = () => {
 
         {/* Additional Benefits */}
         <div className="bg-white p-8 rounded-2xl shadow-lg">
-          <h3 className="text-3xl font-bold text-center text-gray-800 mb-8">Beyond ₹50+ Lakh Cash Prizes</h3>
+          <h3 className="text-3xl font-bold text-center text-gray-800 mb-8">Beyond ₹3 Lakh Cash Prizes</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center p-4 border border-gray-200 rounded-lg">
               <div className="text-3xl mb-2">🤝</div>
@@ -219,10 +219,10 @@ const Prizes: React.FC = () => {
             className="inline-flex items-center bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-8 py-4 rounded-full text-xl font-bold hover:shadow-2xl transform hover:scale-105 transition-all duration-300 space-x-3"
           >
             <Trophy className="h-6 w-6" />
-            <span>Compete for ₹50+ Lakh</span>
+            <span>Compete for ₹3 Lakh</span>
             <Trophy className="h-6 w-6" />
           </a>
-          <p className="mt-4 text-gray-600">Registration closes October 15, 2025</p>
+          <p className="mt-4 text-gray-600">Registration closes December 25, 2025</p>
         </div>
       </div>
     </section>

@@ -4,7 +4,7 @@ import { Calendar, Clock, CheckCircle } from 'lucide-react';
 const Timeline: React.FC = () => {
   const timelineEvents = [
     {
-      date: "October 15, 2025",
+      date: "December 25, 2025",
       title: "Registration Deadline",
       description: "Final day to submit your application and secure your spot",
       status: "upcoming",
@@ -12,42 +12,42 @@ const Timeline: React.FC = () => {
       important: true
     },
     {
-      date: "October 16-30, 2025",
+      date: "January 25-30, 2026",
       title: "Initial Screening",
       description: "Expert panel reviews all submissions for innovation and feasibility",
       status: "upcoming",
       color: "blue"
     },
     {
-      date: "November 1, 2025",
+      date: "January 10, 2026",
       title: "Top 100 Announced",
       description: "Shortlisted participants notified via email and phone",
       status: "upcoming",
       color: "purple"
     },
     {
-      date: "November 2-10, 2025",
+      date: "February 1 - 10, 2026",
       title: "Detailed Evaluation",
       description: "In-depth assessment by IIT professors and industry experts",
       status: "upcoming",
       color: "orange"
     },
     {
-      date: "November 12, 2025",
+      date: "February 28, 2026",
       title: "Top 50 Finalists",
       description: "Final pitching round participants announced",
       status: "upcoming",
       color: "green"
     },
     {
-      date: "November 15-20, 2025",
+      date: "February 28, 2026",
       title: "Final Pitching Sessions",
       description: "Live presentations to investors and judges panel",
       status: "upcoming",
       color: "indigo"
     },
     {
-      date: "December 1, 2025",
+      date: "March 20, 2026",
       title: "Winners Announcement",
       description: "Grand finale with prize distribution and media coverage",
       status: "upcoming",
@@ -55,7 +55,7 @@ const Timeline: React.FC = () => {
       important: true
     },
     {
-      date: "December 2025 Onwards",
+      date: "February 2026 Onwards",
       title: "Investor Connect & Mentorship",
       description: "Ongoing support and funding opportunities for winners",
       status: "upcoming",
@@ -63,7 +63,7 @@ const Timeline: React.FC = () => {
     }
   ];
 
-  const getColorClasses = (color: string, important?: boolean) => {
+  const getColorClasses = (color: string) => {
     const baseClasses = {
       red: { bg: "from-red-50 to-red-100", border: "border-red-200", accent: "bg-red-500", text: "text-red-700" },
       blue: { bg: "from-blue-50 to-blue-100", border: "border-blue-200", accent: "bg-blue-500", text: "text-blue-700" },
@@ -79,14 +79,14 @@ const Timeline: React.FC = () => {
   };
 
   return (
-    <section id="timeline" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
-      <div className="container mx-auto px-4">
+<section id="timeline" className="scroll-mt-14 py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+<div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
             Competition <span className="bg-gradient-to-r from-orange-500 to-green-600 bg-clip-text text-transparent">Timeline</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Your complete roadmap from registration to winning ₹50+ Lakh. Mark these important dates in your calendar!
+            Your complete roadmap from registration to winning ₹3 Lakh. Mark these important dates in your calendar!
           </p>
         </div>
 
@@ -108,25 +108,24 @@ const Timeline: React.FC = () => {
         </div>
 
         {/* Timeline */}
-        <div className="relative">
-          {/* Vertical Line */}
-          <div className="absolute left-8 top-0 bottom-0 w-1 bg-gradient-to-b from-orange-500 to-green-600 hidden md:block"></div>
-
+        <div className="relative z-0">
+        {/* Vertical Line (kept behind icons) */}
+        <div className="absolute left-3.5 top-[20px] bottom-[90px] w-1 bg-gradient-to-b from-orange-500 to-green-600 hidden md:block z-0"></div>
           <div className="space-y-8">
             {timelineEvents.map((event, index) => {
-              const colorClasses = getColorClasses(event.color, event.important);
+              const colorClasses = getColorClasses(event.color);
               
               return (
-                <div key={index} className="flex items-start space-x-6">
+                <div key={index} className="relative flex flex-col items-center md:flex-row md:items-start md:space-x-6">
                   {/* Timeline Dot */}
-                  <div className="hidden md:flex flex-col items-center">
-                    <div className={`w-8 h-8 ${colorClasses.accent} rounded-full flex items-center justify-center shadow-lg border-4 border-white`}>
-                      <Calendar className="h-4 w-4 text-white" />
-                    </div>
+                  <div className="hidden md:flex flex-col items-center relative z-10">
+                  <div className={`w-8 h-8 ${colorClasses.accent} rounded-full flex items-center justify-center shadow-lg border-4 border-white`}>
+                  <Calendar className="h-4 w-4 text-white" />
+                  </div>
                   </div>
 
                   {/* Event Card */}
-                  <div className={`flex-1 bg-gradient-to-br ${colorClasses.bg} p-6 rounded-2xl border-2 ${colorClasses.border} shadow-lg hover:shadow-xl transition-all duration-300 ${event.important ? 'border-l-8 border-l-red-500' : ''}`}>
+                  <div className={`flex-1 bg-gradient-to-br ${colorClasses.bg} p-6 rounded-2xl border-2 ${colorClasses.border} shadow-lg hover:shadow-xl transition-all duration-300 ${event.important ? 'border-l-3' : ''}`}>
                     <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
                       <div className="flex items-center space-x-3 mb-2 md:mb-0">
                         <div className={`w-3 h-3 ${colorClasses.accent} rounded-full`}></div>
@@ -152,15 +151,15 @@ const Timeline: React.FC = () => {
 
         {/* Important Reminders */}
         <div className="mt-16 grid md:grid-cols-2 gap-8">
-          <div className="bg-red-50 border-2 border-red-200 p-6 rounded-2xl">
+        <div className="bg-red-50 border-2 border-red-500 p-6 rounded-2xl animate-pulse-border hover:scale-[1] transition-transform duration-500">
             <div className="flex items-center space-x-3 mb-4">
               <div className="bg-red-500 p-2 rounded-full">
                 <Clock className="h-5 w-5 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-red-700">⚠️ Critical Deadline</h3>
+              <h3 className="text-xl font-bold text-red-700">Critical Deadline</h3>
             </div>
             <p className="text-red-700 mb-3">
-              <strong>October 15, 2025</strong> is the absolute final date for registration. 
+              <strong>December 25, 2025</strong> is the absolute final date for registration. 
               No extensions will be provided under any circumstances.
             </p>
             <a
@@ -178,7 +177,7 @@ const Timeline: React.FC = () => {
               <div className="bg-green-500 p-2 rounded-full">
                 <CheckCircle className="h-5 w-5 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-green-700">📋 Stay Updated</h3>
+              <h3 className="text-xl font-bold text-green-700">Stay Updated</h3>
             </div>
             <p className="text-green-700 mb-3">
               All registered participants will receive email and SMS updates for each phase. 
@@ -195,7 +194,7 @@ const Timeline: React.FC = () => {
           <div className="bg-gradient-to-r from-orange-500 to-green-600 text-white p-8 rounded-2xl">
             <h3 className="text-3xl font-bold mb-4">Don't Wait - Start Your Journey Today!</h3>
             <p className="text-xl mb-6">
-              Every day you delay is a day closer to missing out on ₹50+ Lakh and incredible opportunities.
+              Every day you delay is a day closer to missing out on ₹3 Lakh and incredible opportunities.
             </p>
             <a
               href="https://pitchkaroindia.fillout.com/apply"

@@ -109,7 +109,7 @@ const FeeExplanation: React.FC = () => {
             </p>
             <div className="bg-red-50 p-4 rounded-lg mb-6">
               <p className="text-red-700 font-semibold">
-                Apply before <strong>October 15, 2025</strong>. Limited entries accepted.
+                Apply before <strong>December 25, 2025</strong>. Limited entries accepted.
               </p>
             </div>
             <p className="text-xl text-gray-700 italic mb-6">

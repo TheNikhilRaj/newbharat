@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import { Menu, X, Trophy } from 'lucide-react';
 
 const Header: React.FC = () => {
@@ -51,11 +50,11 @@ const Header: React.FC = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2 flex-shrink-0">
-              <div className="bg-gradient-to-r from-orange-500 to-green-600 p-2 rounded-full">
-                <Trophy className="h-8 w-8 text-white" />
+              <div className="bg-gradient-to-r from-white/2 to-white/2 p-1 rounded-full flex items-center justify-center">
+                <img src="/pitchkaro-icon-1.png" alt="Pasted image 2" className="h-8 w-8 object-contain" />
               </div>
               <div>
-                <h1 className="text-lg sm:text-xl font-bold bg-gradient-to-r from-orange-500 to-green-600 bg-clip-text text-transparent">
+                <h1 className="text-lg sm:text-xl font-bold bg-gradient-to-r from-gray-900 to-gray-900 bg-clip-text text-transparent">
                   PitchKaroIndia
                 </h1>
                 <p className="text-xs text-gray-600 hidden sm:block">2025</p>

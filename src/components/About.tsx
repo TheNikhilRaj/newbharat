@@ -3,15 +3,14 @@ import { Target, Users, Award, Heart } from 'lucide-react';
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="py-12 sm:py-16 lg:py-20 bg-white">
+    <section id="about" className="scroll-mt-16 py-12 sm:py-16 lg:py-16 bg-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
             About <span className="bg-gradient-to-r from-orange-500 to-green-600 bg-clip-text text-transparent">PitchKaroIndia 2025</span>
           </h2>
-          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-4">
-            India's first national startup pitching platform where dreams meet opportunity. 
-            From students with breakthrough ideas to seasoned entrepreneurs, everyone has a chance to win big.
+          <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-4">
+            PitchKaro India is a national-level startup pitching initiative designed to promote innovation and entrepreneurship among students, startups, and innovators across the country.
           </p>
         </div>
 
@@ -64,7 +63,7 @@ const About: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                <p className="text-gray-700 text-sm sm:text-base">₹50+ Lakh total prize pool - India's most rewarding competition</p>
+                <p className="text-gray-700 text-sm sm:text-base">₹3 Lakh total prize pool - India's most rewarding competition</p>
               </div>
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-green-500 rounded-full"></div>
@@ -90,7 +89,7 @@ const About: React.FC = () => {
         <div className="text-center bg-gradient-to-r from-orange-500 to-green-600 text-white p-8 sm:p-12 rounded-2xl">
           <Target className="h-10 w-10 sm:h-12 sm:w-12 mx-auto mb-6" />
           <div className="mb-6">
-            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">₹50+ Lakh Prize Pool</h3>
+            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">₹3 Lakh Prize Pool</h3>
             <p className="text-lg sm:text-xl opacity-90">India's Most Rewarding Startup Competition</p>
           </div>
           <h3 className="text-2xl sm:text-3xl font-bold mb-4">Our Mission</h3>

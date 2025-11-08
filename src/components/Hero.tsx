@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Calendar, Clock, Trophy, Star } from 'lucide-react';
+import { Clock, Trophy } from 'lucide-react';
 
 const Hero: React.FC = () => {
   const [timeLeft, setTimeLeft] = useState({
@@ -10,7 +10,7 @@ const Hero: React.FC = () => {
   });
 
   useEffect(() => {
-    const targetDate = new Date('2025-10-15T23:59:59').getTime();
+    const targetDate = new Date('2025-12-25T23:59:59').getTime();
 
     const timer = setInterval(() => {
       const now = new Date().getTime();
@@ -44,20 +44,22 @@ const Hero: React.FC = () => {
         }}></div>
       </div>
 
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 relative z-10">
+<div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-12 relative z-10">
         <div className="text-center max-w-4xl mx-auto">
           {/* Main Headline */}
           <div className="mb-6">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold bg-gradient-to-r from-orange-500 via-red-500 to-green-600 bg-clip-text text-transparent leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold 
+              bg-gradient-to-r from-orange-500 via-red-500 to-green-600 
+              bg-clip-text text-transparent leading-tight pb-2">
               India's Biggest
-            </h1>
+              </h1>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-800 mt-2">
               Startup Pitching Event
             </h2>
             <div className="flex items-center justify-center mt-4 space-x-1 sm:space-x-2">
               <Trophy className="h-6 w-6 sm:h-8 sm:w-8 text-yellow-500" />
               <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-orange-600">
-                Win From ₹50+ Lakh
+                Total Prize Pool ₹3,00,000
               </p>
               <Trophy className="h-6 w-6 sm:h-8 sm:w-8 text-yellow-500" />
             </div>
@@ -85,7 +87,7 @@ const Hero: React.FC = () => {
           <div className="mb-6 sm:mb-8">
             <p className="text-base sm:text-lg font-semibold text-gray-700 mb-4 flex items-center justify-center px-4">
               <Clock className="h-4 w-4 sm:h-5 sm:w-5 mr-2 text-red-500" />
-              Registration Deadline: October 15, 2025
+              Registration Deadline: December 25, 2025
             </p>
             <div className="flex justify-center space-x-2 sm:space-x-4 px-4">
               <div className="bg-white/90 backdrop-blur-sm p-3 sm:p-4 rounded-lg shadow-lg border border-orange-200 min-w-0 flex-1 max-w-20 sm:max-w-24">

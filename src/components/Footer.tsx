@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Trophy, Calendar, MapPin, Phone } from 'lucide-react';
+import { Mail, Trophy, Calendar, MapPin } from 'lucide-react';
 
 const Footer: React.FC = () => {
   const scrollToSection = (sectionId: string) => {
@@ -11,18 +11,18 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-br from-gray-900 to-black text-white py-16">
+    <footer className="bg-gradient-to-br from-gray-900 to-black text-white py-6">
       <div className="container mx-auto px-4">
         {/* Main Footer Content */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
           {/* Brand Section */}
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
-              <div className="bg-gradient-to-r from-orange-500 to-green-600 p-3 rounded-full">
-                <Trophy className="h-8 w-8 text-white" />
+              <div className="bg-gray-910 p-2 rounded-full flex items-center justify-center">
+                <img src="/pitchkaro-icon-1.png" alt="Pasted image 2" className="h-8 w-8 object-contain" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold bg-gradient-to-r from-orange-500 to-green-600 bg-clip-text text-transparent">
+                <h1 className="text-2xl font-bold bg-gradient-to-r from-white/80 to-white/80 bg-clip-text text-transparent">
                   PitchKaroIndia
                 </h1>
                 <p className="text-gray-400">2025</p>
@@ -75,14 +75,14 @@ const Footer: React.FC = () => {
 
           {/* Important Information */}
           <div>
-            <h3 className="text-xl font-bold mb-6">Important Info</h3>
+            <h3 className="text-xl font-bold mb-1">Important Info</h3>
             <div className="space-y-4">
               <div className="bg-gradient-to-r from-red-600 to-red-700 p-4 rounded-lg">
                 <div className="flex items-center space-x-2 mb-2">
                   <Calendar className="h-5 w-5" />
                   <p className="font-bold">Registration Deadline</p>
                 </div>
-                <p className="text-sm">October 15, 2025</p>
+                <p className="text-sm">December 25, 2025</p>
               </div>
               
               <div className="bg-gradient-to-r from-green-600 to-green-700 p-4 rounded-lg">
@@ -102,7 +102,7 @@ const Footer: React.FC = () => {
         </div>
 
         {/* Registration CTA */}
-        <div className="border-t border-gray-700 pt-12 mb-8">
+        <div className="border-t border-gray-700 pt-6 mb-6">
           <div className="text-center bg-gradient-to-r from-orange-600 to-green-600 p-8 rounded-2xl">
             <h3 className="text-2xl font-bold mb-4">🚀 Don't Miss Out on India's Biggest Opportunity! 🚀</h3>
             <p className="text-lg mb-6">
@@ -117,13 +117,13 @@ const Footer: React.FC = () => {
               <span>Register Now - ₹249</span>
             </a>
             <p className="mt-4 text-sm opacity-90">
-              ⏰ Deadline: October 15, 2025 | 🏆 Prize Pool: ₹50+ Lakh | 🤝 20+ Investors
+              ⏰ Deadline: December 25, 2025 | 🏆 Prize Pool: ₹50+ Lakh | 🤝 20+ Investors
             </p>
           </div>
         </div>
 
         {/* Bottom Footer */}
-        <div className="border-t border-gray-700 pt-8">
+        <div className="border-t border-gray-700 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
             <div className="text-gray-400 text-sm">
               © 2025 PitchKaroIndia. All rights reserved. | India ka apna pitching platform. | 
@@ -140,7 +140,7 @@ const Footer: React.FC = () => {
         </div>
 
         {/* Final Message */}
-        <div className="mt-8 text-center">
+        <div className="mt-6 text-center">
           <p className="text-gray-400 text-sm italic">
             "Empowering India's next generation of entrepreneurs - one brilliant idea at a time."
           </p>

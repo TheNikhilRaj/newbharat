@@ -69,21 +69,21 @@ const Process: React.FC = () => {
   ];
 
   return (
-    <section id="process" className="py-20 bg-white">
+    <section id="process" className="scroll-mt-14 py-20 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
             7-Step <span className="bg-gradient-to-r from-orange-500 to-green-600 bg-clip-text text-transparent">Participation Process</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            From registration to winning - here's your complete journey to potentially winning ₹50+ Lakh and connecting with investors
+            From registration to winning - here's your complete journey to potentially winning ₹3 Lakh and connecting with investors
           </p>
         </div>
 
         {/* Process Steps */}
         <div className="relative">
           {/* Connection Line */}
-          <div className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-orange-500 to-green-600 transform -translate-x-1/2"></div>
+          <div className="hidden lg:block absolute left-1/2 top-[80px] bottom-[80px] w-1 bg-gradient-to-b from-orange-500 to-green-600 -translate-x-1/2 z-10"></div>
 
           <div className="space-y-12">
             {steps.map((stepData, index) => (
@@ -109,10 +109,10 @@ const Process: React.FC = () => {
                 </div>
 
                 {/* Step Number Circle */}
-                <div className="hidden lg:flex w-2/12 justify-center">
-                  <div className={`bg-gradient-to-br ${stepData.color} w-12 h-12 rounded-full flex items-center justify-center shadow-lg border-4 border-white`}>
-                    <span className="text-white font-bold text-lg">{stepData.step}</span>
-                  </div>
+                <div className="hidden lg:flex w-2/12 justify-center relative z-20">
+                <div className={`bg-gradient-to-br ${stepData.color} w-12 h-12 rounded-full flex items-center justify-center shadow-lg border-4 border-white`}>
+                <span className="text-white font-bold text-lg">{stepData.step}</span>
+                </div>
                 </div>
 
                 {/* Spacer */}
@@ -151,19 +151,19 @@ const Process: React.FC = () => {
             <ul className="space-y-3 text-gray-700">
               <li className="flex items-start space-x-2">
                 <span className="text-green-500 font-bold">•</span>
-                <span><strong>Registration Deadline:</strong> October 15, 2025</span>
+                <span><strong>Registration Deadline:</strong> December 25, 2025</span>
               </li>
               <li className="flex items-start space-x-2">
                 <span className="text-green-500 font-bold">•</span>
-                <span><strong>Initial Screening:</strong> October 16-30, 2025</span>
+                <span><strong>Initial Screening:</strong> January 25-30, 2026</span>
               </li>
               <li className="flex items-start space-x-2">
                 <span className="text-green-500 font-bold">•</span>
-                <span><strong>Final Pitching:</strong> November 15-20, 2025</span>
+                <span><strong>Final Pitching:</strong> February 28, 2026</span>
               </li>
               <li className="flex items-start space-x-2">
                 <span className="text-green-500 font-bold">•</span>
-                <span><strong>Results Announced:</strong> December 1, 2025</span>
+                <span><strong>Results Announced:</strong> February 28, 2026</span>
               </li>
             </ul>
           </div>
@@ -186,7 +186,7 @@ const Process: React.FC = () => {
               <span>Start Step 1 - Register Now</span>
             </a>
             <p className="mt-4 text-sm opacity-90">
-              Registration fee: Only ₹249 | Deadline: October 15, 2025
+              Registration fee: Only ₹249 | Deadline: December 25, 2025
             </p>
           </div>
         </div>

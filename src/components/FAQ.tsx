@@ -68,7 +68,7 @@ const FAQ: React.FC = () => {
   ];
 
   return (
-    <section id="faq" className="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+<section id="faq" className="scroll-mt-14 py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
@@ -120,7 +120,7 @@ const FAQ: React.FC = () => {
               We're here to help! Reach out to us for any additional queries or clarifications.
             </p>
             <div className="space-y-4">
-              <p className="font-semibold">📧 Email: pitchkaroindia@gmail.com</p>
+              <p className="font-semibold">Email: pitchkaroindia@gmail.com</p>
               <p className="text-sm opacity-90">We respond to all queries within 24 hours</p>
             </div>
             <div className="mt-6">

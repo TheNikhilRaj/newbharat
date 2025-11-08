@@ -9,7 +9,7 @@ const Eligibility: React.FC = () => {
   ];
 
   return (
-    <section id="eligibility" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+    <section id="eligibility" className="scroll-mt-16 py-16 bg-gradient-to-br from-gray-50 to-blue-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
@@ -135,7 +135,7 @@ const Eligibility: React.FC = () => {
           <div className="bg-gradient-to-r from-orange-500 to-green-600 text-white p-8 rounded-2xl">
             <h3 className="text-2xl font-bold mb-4">Ready to Join India's Biggest Startup Competition?</h3>
             <p className="text-lg mb-6">
-              Don't let this opportunity slip away. Register now and take the first step towards winning ₹50+ Lakh!
+              Don't let this opportunity slip away. Register now and take the first step towards winning ₹3 Lakh!
             </p>
             <a
               href="https://pitchkaroindia.fillout.com/apply"
