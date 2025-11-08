@@ -53,7 +53,8 @@ const Prizes: React.FC = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Prize Pool: <span className="bg-gradient-to-r from-yellow-500 via-orange-500 to-red-500 bg-clip-text text-transparent">₹<AnimatedNumber value={300000} /></span>
+            Prize Pool: <span className="bg-gradient-to-r from-yellow-500 via-orange-500 to-red-500 bg-clip-text text-transparent">
+              ₹3,00,000</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             India's most rewarding startup competition with substantial cash prizes and invaluable opportunities for growth.
@@ -66,7 +67,7 @@ const Prizes: React.FC = () => {
             <Trophy className="h-16 w-16 text-yellow-500 mx-auto mb-4" />
             <h3 className="text-2xl font-bold text-gray-800 mb-2">Total Prize Pool</h3>
             <div className="text-5xl font-bold bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent">
-              ₹<AnimatedNumber value={300000} />
+              ₹3,00,000
             </div>
             <p className="text-gray-600 mt-2">Cash + Opportunities</p>
           </div>

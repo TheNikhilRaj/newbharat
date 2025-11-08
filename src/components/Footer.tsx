@@ -56,7 +56,7 @@ const Footer: React.FC = () => {
                 Eligibility Criteria
               </button>
               <button onClick={() => scrollToSection('prizes')} className="block text-gray-300 hover:text-orange-400 transition-colors">
-                Prize Pool - ₹50+ Lakh
+                Prize Pool - ₹3 Lakh
               </button>
               <button onClick={() => scrollToSection('process')} className="block text-gray-300 hover:text-orange-400 transition-colors">
                 7-Step Process
@@ -117,7 +117,7 @@ const Footer: React.FC = () => {
               <span>Register Now - ₹249</span>
             </a>
             <p className="mt-4 text-sm opacity-90">
-              ⏰ Deadline: December 25, 2025 | 🏆 Prize Pool: ₹50+ Lakh | 🤝 20+ Investors
+              ⏰ Deadline: December 25, 2025 | 🏆 Prize Pool: ₹3 Lakh | 🤝 20+ Investors
             </p>
           </div>
         </div>
@@ -130,7 +130,7 @@ const Footer: React.FC = () => {
               <Link to="/terms" className="hover:text-orange-400 transition-colors ml-2" onClick={() => window.scrollTo(0, 0)}>Terms & Conditions</Link>
             </div>
             <div className="flex items-center space-x-6 text-sm text-gray-400">
-              <span>🇮🇳 Proudly Indian</span>
+              <span>Proudly Indian</span>
               <span>•</span>
               <span>Merit-Based Selection</span>
               <span>•</span>

@@ -11,7 +11,7 @@ const FAQ: React.FC = () => {
     },
     {
       question: "What is the registration fee and what does it cover?",
-      answer: "The registration fee is only ₹249, which covers your application processing, evaluation by expert judges, access to feedback from IIT professors and industry experts, participation in networking events, and eligibility for all prizes and investor meetings. This is an incredibly small investment for access to ₹50+ Lakh prize pool and potential funding opportunities."
+      answer: "The registration fee is only ₹249, which covers your application processing, evaluation by expert judges, access to feedback from IIT professors and industry experts, participation in networking events, and eligibility for all prizes and investor meetings. This is an incredibly small investment for access to ₹3 Lakh prize pool and potential funding opportunities."
     },
     {
       question: "How are winners selected and by whom?",

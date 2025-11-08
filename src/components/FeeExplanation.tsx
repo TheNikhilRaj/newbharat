@@ -50,7 +50,7 @@ const FeeExplanation: React.FC = () => {
                 <p className="text-lg font-semibold text-gray-800">Think of it this way:</p>
               </div>
               <p className="text-xl text-gray-700 italic">
-                "Ek chhoti si chai ki keemat par, aap jeet sakte ho ₹50+ Lakh aur investor ka trust."
+                "Ek chhoti si chai ki keemat par, aap jeet sakte ho ₹3 Lakh aur investor ka trust."
               </p>
               <p className="text-gray-600 mt-4">
                 This small contribution keeps the process fair, efficient, and impactful – giving you access to India's premier national pitching platform.
@@ -86,7 +86,7 @@ const FeeExplanation: React.FC = () => {
             <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
               <CheckCircle className="h-8 w-8 text-orange-500 mb-4" />
               <h4 className="font-bold text-gray-800 mb-2">Prize Opportunity</h4>
-              <p className="text-gray-600 text-sm">Real shot at the ₹50+ Lakh prize pool and funding</p>
+              <p className="text-gray-600 text-sm">Real shot at the ₹3 Lakh prize pool and funding</p>
             </div>
           </div>
         </div>

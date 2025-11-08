@@ -167,7 +167,7 @@ const Judges: React.FC = () => {
               <p className="text-gray-600">Expert Judges</p>
             </div>
             <div className="p-4">
-              <div className="text-3xl font-bold text-green-600 mb-2">₹50L+</div>
+              <div className="text-3xl font-bold text-green-600 mb-2">₹3L</div>
               <p className="text-gray-600">Prize Pool</p>
             </div>
             <div className="p-4">

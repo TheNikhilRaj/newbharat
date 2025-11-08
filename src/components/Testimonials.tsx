@@ -4,7 +4,7 @@ import { Quote, Star, Users, Heart } from 'lucide-react';
 const Testimonials: React.FC = () => {
   const testimonials = [
     {
-      quote: "Finally, a competition that focuses on merit over connections. The ₹50+ Lakh prize pool and investor access make this India's most valuable startup platform.",
+      quote: "Finally, a competition that focuses on merit over connections. The ₹3 Lakh prize pool and investor access make this India's most valuable startup platform.",
       author: "Priya Sharma",
       title: "Venture Capital Partner",
       type: "investor",
@@ -131,8 +131,8 @@ const Testimonials: React.FC = () => {
           <h3 className="text-3xl font-bold text-gray-800 mb-6">
             Ready to Be Part of This Revolutionary Platform?
           </h3>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Join thousands of innovative minds who are already preparing to compete for ₹50+ Lakh and transform their ideas into reality.
+          <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            Join thousands of innovative minds who are already preparing to compete for ₹3 Lakh and transform their ideas into reality.
           </p>
           <a
             href="https://pitchkaroindia.fillout.com/apply"
